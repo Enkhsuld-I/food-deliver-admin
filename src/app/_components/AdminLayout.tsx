@@ -1,6 +1,7 @@
 import react from "react"
 import { Header } from "./Header"
 import { Sidebar } from "./Sidebar"
+import { Category } from "./Category"
 
 
 
@@ -9,7 +10,7 @@ export const AdminLayout = ({children}: {children: react.ReactNode}) =>{
         <div className="flex">
             <Sidebar></Sidebar>
             <div className="w-full">
-                <Header></Header>
+                <Category></Category>
                 {children}
             </div>
         </div>

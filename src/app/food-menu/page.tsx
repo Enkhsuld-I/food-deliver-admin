@@ -2,7 +2,7 @@ import NewDish from "@/components/main/new-dish";
 
 import { AdminLayout } from "@/app/_components/AdminLayout";
 
-export default function productsPage() {
+export default function foodmenuPage() {
   return (
    <div>
     <AdminLayout>
